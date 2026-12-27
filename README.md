@@ -9,9 +9,8 @@
     - Mobile application development, Java, Physics
   - Topics I am interested in:
     - Physics, Artificial Intelligence
-
-  ## My Stats
-  <p align="center">
+    - Apparently and surprisingly, I find competitive programming interesting
+  <p>
     <img src="https://www.codewars.com/users/ben-mathu/badges/large">
   </p>
 </details>
